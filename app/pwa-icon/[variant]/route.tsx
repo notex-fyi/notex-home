@@ -1,6 +1,8 @@
 import { ImageResponse } from 'next/og'
 import { BrandMark } from '@/lib/brand-mark'
 
+export const dynamic = 'force-static'
+
 const variants = {
   '32': { size: 32, padded: false },
   '48': { size: 48, padded: false },

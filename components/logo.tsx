@@ -6,7 +6,7 @@ export function Logo({ className = '' }: { className?: string }) {
         <span className="size-2.5 rounded-full bg-primary" />
       </span>
       <span>
-        not<span className="text-primary">·</span>ex
+        not<span className="text-festival">·</span>ex
       </span>
     </span>
   )

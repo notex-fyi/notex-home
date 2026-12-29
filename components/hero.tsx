@@ -31,7 +31,7 @@ export function Hero() {
 
       <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-16 md:px-10 md:pb-20 lg:pl-28">
         <p data-fade className="mb-6 inline-flex items-center gap-3 text-xs tracking-[0.3em] text-muted-foreground uppercase">
-          <span className="najdi w-10 text-primary" aria-hidden="true" />
+          <span className="najdi w-10 text-accent" aria-hidden="true" />
           Unlisted by design
         </p>
 
@@ -41,7 +41,7 @@ export function Hero() {
           </span>
           <span data-line className="block overflow-hidden pb-2">
             <span className="block">
-              things <span className="text-primary">live.</span>
+              things <span className="festival-text">live.</span>
             </span>
           </span>
         </h1>

@@ -14,7 +14,7 @@ export function SiteFooter() {
           <span className="font-display text-4xl leading-none font-semibold tracking-tight text-balance md:text-7xl">
             Already invited?
             <br />
-            <span className="text-primary">Step inside.</span>
+            <span className="festival-text">Step inside.</span>
           </span>
           <span className="inline-flex size-16 items-center justify-center rounded-full bg-primary text-primary-foreground transition-transform group-hover:rotate-45 md:size-24">
             <ArrowUpRight className="size-7 md:size-10" aria-hidden="true" />

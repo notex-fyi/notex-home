@@ -37,7 +37,7 @@ export function AccessSection() {
       eyebrow="Access"
       title={
         <>
-          You see one door. notex decides which <span className="text-accent">rooms</span> exist for you.
+          You see one door. notex decides which <span className="text-festival">rooms</span> exist for you.
         </>
       }
       onReveal={animateMatrix}

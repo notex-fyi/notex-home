@@ -4,26 +4,28 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Palette: dusk sky, dune sand, saffron sun, oasis teal */
+/* Palette: deep palm night, jade, saffron, festival coral */
 :root {
-  --background: #0e1726;
-  --foreground: #ecdfc6;
-  --card: #142035;
-  --card-foreground: #ecdfc6;
-  --popover: #142035;
-  --popover-foreground: #ecdfc6;
-  --primary: #e3a63f;
-  --primary-foreground: #0e1726;
-  --secondary: #142035;
-  --secondary-foreground: #ecdfc6;
-  --muted: #142035;
-  --muted-foreground: #8f97a8;
-  --accent: #2f9e90;
-  --accent-foreground: #0e1726;
-  --destructive: #e3a63f;
-  --border: rgba(236, 223, 198, 0.12);
-  --input: rgba(236, 223, 198, 0.16);
-  --ring: #e3a63f;
+  --background: #03211c;
+  --foreground: #f1f6ef;
+  --card: #082e27;
+  --card-foreground: #f1f6ef;
+  --popover: #082e27;
+  --popover-foreground: #f1f6ef;
+  --primary: #2fc79d;
+  --primary-foreground: #03211c;
+  --secondary: #082e27;
+  --secondary-foreground: #f1f6ef;
+  --muted: #082e27;
+  --muted-foreground: #8fb4a8;
+  --accent: #ffb41c;
+  --accent-foreground: #03211c;
+  --festival: #f2542d;
+  --festival-foreground: #03211c;
+  --destructive: #f2542d;
+  --border: rgba(241, 246, 239, 0.12);
+  --input: rgba(241, 246, 239, 0.16);
+  --ring: #2fc79d;
   --radius: 0.375rem;
 }
 
@@ -45,6 +47,8 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-festival: var(--festival);
+  --color-festival-foreground: var(--festival-foreground);
   --color-destructive: var(--destructive);
   --color-border: var(--border);
   --color-input: var(--input);
@@ -78,6 +82,24 @@
   background:
     linear-gradient(135deg, currentColor 50%, transparent 50%) 0 0 / 10px 10px repeat-x,
     linear-gradient(225deg, currentColor 50%, transparent 50%) 0 0 / 10px 10px repeat-x;
+}
+
+@utility festival-text {
+  background: linear-gradient(100deg, var(--primary) 0%, var(--accent) 50%, var(--festival) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility festival-band {
+  /* Pennant-like color band, the three festival hues in equal measure */
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--primary) 0 33.33%,
+    var(--accent) 33.33% 66.66%,
+    var(--festival) 66.66% 100%
+  );
 }
 
 @utility redacted {

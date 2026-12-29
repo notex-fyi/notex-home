@@ -2,7 +2,12 @@ import type { Metadata } from 'next'
 import { PlainPage } from '@/components/plain-page'
 import { CONTACT_EMAIL } from '@/lib/site'
 
-export const metadata: Metadata = { title: 'Privacy — notex' }
+export const metadata: Metadata = {
+  title: 'Privacy',
+  description: 'How notex handles the small amount of data it needs to run sign-in and scoped access.',
+  alternates: { canonical: '/privacy' },
+  openGraph: { url: '/privacy', title: 'Privacy — notex' },
+}
 
 export default function PrivacyPage() {
   return (

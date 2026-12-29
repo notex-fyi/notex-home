@@ -1,3 +1,10 @@
+export const SITE_URL = 'https://notex.fyi'
+export const SITE_NAME = 'notex'
+export const SITE_TITLE = 'notex — quiet infrastructure for unfinished things'
+export const SITE_DESCRIPTION =
+  'notex is an independent hosting layer for prototypes, demos and small tools. One sign-in, scoped access, nothing listed in public.'
+export const THEME_COLOR = '#03211c'
+
 export const LOGIN_URL = 'https://login.notex.fyi'
 export const CONTACT_EMAIL = 'hello@notex.fyi'
 

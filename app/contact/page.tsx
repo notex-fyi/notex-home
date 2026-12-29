@@ -3,7 +3,12 @@ import { ArrowUpRight } from 'lucide-react'
 import { PlainPage } from '@/components/plain-page'
 import { CONTACT_EMAIL, LOGIN_URL } from '@/lib/site'
 
-export const metadata: Metadata = { title: 'Contact — notex' }
+export const metadata: Metadata = {
+  title: 'Contact',
+  description: 'Reach the notex team about access, workspaces or anything else.',
+  alternates: { canonical: '/contact' },
+  openGraph: { url: '/contact', title: 'Contact — notex' },
+}
 
 export default function ContactPage() {
   return (

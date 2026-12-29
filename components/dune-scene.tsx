@@ -12,6 +12,7 @@ const duneVertex = /* glsl */ `
   uniform float uPixel;
   varying float vH;
   varying float vDist;
+  varying float vX;
 
   float dune(vec2 p) {
     float h = 0.0;
@@ -26,6 +27,7 @@ const duneVertex = /* glsl */ `
     vec3 p = position;
     p.y = dune(p.xz);
     vH = p.y;
+    vX = p.x;
     vec4 mv = modelViewMatrix * vec4(p, 1.0);
     vDist = -mv.z;
     gl_Position = projectionMatrix * mv;
@@ -37,15 +39,20 @@ const duneFragment = /* glsl */ `
   uniform vec3 uLow;
   uniform vec3 uMid;
   uniform vec3 uHigh;
+  uniform vec3 uCoral;
+  uniform float uTime;
   varying float vH;
   varying float vDist;
+  varying float vX;
 
   void main() {
     vec2 c = gl_PointCoord - 0.5;
     if (dot(c, c) > 0.25) discard;
     float t = smoothstep(-2.5, 4.5, vH);
-    vec3 col = mix(uLow, uMid, t);
-    col = mix(col, uHigh, smoothstep(0.78, 1.0, t));
+    float band = 0.5 + 0.5 * sin(vX * 0.045 + uTime * 0.15);
+    vec3 crest = mix(uHigh, uCoral, band);
+    vec3 col = mix(uLow, uMid, smoothstep(0.35, 0.8, t));
+    col = mix(col, crest, smoothstep(0.62, 1.0, t));
     float fade = 1.0 - smoothstep(25.0, 95.0, vDist);
     gl_FragColor = vec4(col, fade * (0.35 + t * 0.65));
   }
@@ -53,12 +60,14 @@ const duneFragment = /* glsl */ `
 
 const sunFragment = /* glsl */ `
   uniform vec3 uColor;
+  uniform vec3 uColor2;
   varying vec2 vUv;
   void main() {
     float d = distance(vUv, vec2(0.5));
     float disc = 1.0 - smoothstep(0.22, 0.225, d);
     float glow = pow(1.0 - smoothstep(0.0, 0.5, d), 2.6) * 0.55;
-    gl_FragColor = vec4(uColor, disc + glow);
+    vec3 col = mix(uColor, uColor2, smoothstep(0.72, 0.28, vUv.y));
+    gl_FragColor = vec4(col, disc + glow);
   }
 `
 
@@ -100,9 +109,10 @@ export function DuneScene() {
       uniforms: {
         uTime: { value: 0 },
         uPixel: { value: dpr * 2.1 },
-        uLow: { value: new THREE.Color('#2f9e90') },
-        uMid: { value: new THREE.Color('#ecdfc6') },
-        uHigh: { value: new THREE.Color('#e3a63f') },
+        uLow: { value: new THREE.Color('#1d8f72') },
+        uMid: { value: new THREE.Color('#2fc79d') },
+        uHigh: { value: new THREE.Color('#ffb41c') },
+        uCoral: { value: new THREE.Color('#f2542d') },
       },
     })
     const dunes = new THREE.Points(duneGeo, duneMat)
@@ -117,18 +127,21 @@ export function DuneScene() {
         fragmentShader: sunFragment,
         transparent: true,
         depthWrite: false,
-        uniforms: { uColor: { value: new THREE.Color('#e3a63f') } },
+        uniforms: {
+          uColor: { value: new THREE.Color('#ffb41c') },
+          uColor2: { value: new THREE.Color('#f2542d') },
+        },
       }),
     )
     sunGroup.add(sun)
 
-    const ringMat = new THREE.MeshBasicMaterial({ color: '#ecdfc6', transparent: true, opacity: 0.55 })
+    const ringMat = new THREE.MeshBasicMaterial({ color: '#f1f6ef', transparent: true, opacity: 0.55 })
     const ring = new THREE.Mesh(new THREE.TorusGeometry(19, 0.06, 8, 200), ringMat)
     ring.rotation.x = Math.PI * 0.42
     sunGroup.add(ring)
     const ring2 = new THREE.Mesh(
       new THREE.TorusGeometry(23, 0.035, 8, 200),
-      new THREE.MeshBasicMaterial({ color: '#2f9e90', transparent: true, opacity: 0.6 }),
+      new THREE.MeshBasicMaterial({ color: '#2fc79d', transparent: true, opacity: 0.7 }),
     )
     ring2.rotation.set(Math.PI * 0.5, Math.PI * 0.18, 0)
     sunGroup.add(ring2)

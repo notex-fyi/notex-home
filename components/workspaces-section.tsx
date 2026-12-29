@@ -12,8 +12,8 @@ const tiles = [
 ]
 
 const statusColor: Record<string, string> = {
-  Live: 'bg-accent',
-  Pilot: 'bg-primary',
+  Live: 'bg-primary',
+  Pilot: 'bg-accent',
   Sunset: 'bg-muted-foreground',
 }
 

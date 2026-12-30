@@ -14,8 +14,11 @@ export function SiteHeader() {
           <Link href="/#platform" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
             Platform
           </Link>
-          <Link href="/#access" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
-            Access
+          <Link href="/#features" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
+            Features
+          </Link>
+          <Link href="/articles" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
+            Articles
           </Link>
           <Link href="/contact" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
             Contact

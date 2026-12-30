@@ -1,5 +1,6 @@
 import { Lock } from 'lucide-react'
 import { LOGIN_URL } from '@/lib/site'
+import wallWorkspaces from '@/public/images/wall-workspaces.webp'
 import { RevealSection } from './reveal-section'
 
 const tiles = [
@@ -21,8 +22,10 @@ export function WorkspacesSection() {
   return (
     <RevealSection
       id="workspaces"
-      index="03"
+      index="04"
       eyebrow="Workspaces"
+      wallpaper={wallWorkspaces}
+      lead="Invite only. Sign in to see yours."
       title={
         <>
           Currently hosting a handful of things you <span className="text-primary">can&apos;t see</span> yet.
@@ -34,7 +37,7 @@ export function WorkspacesSection() {
           <li key={i} data-reveal>
             <a
               href={LOGIN_URL}
-              className="group flex h-full flex-col justify-between gap-12 rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/60"
+              className="group flex h-full flex-col justify-between gap-12 rounded-lg border border-border bg-card/75 p-6 backdrop-blur-sm transition-colors hover:border-primary/60"
             >
               <div className="flex items-center justify-between text-xs tracking-widest text-muted-foreground uppercase">
                 <span className="inline-flex items-center gap-2">

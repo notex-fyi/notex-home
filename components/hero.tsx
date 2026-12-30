@@ -32,7 +32,7 @@ export function Hero() {
       <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-16 md:px-10 md:pb-20 lg:pl-28">
         <p data-fade className="mb-6 inline-flex items-center gap-3 text-xs tracking-[0.3em] text-muted-foreground uppercase">
           <span className="najdi w-10 text-accent" aria-hidden="true" />
-          Unlisted by design
+          Unlisted by design &middot; Hosted in KSA
         </p>
 
         <h1 className="font-display text-5xl leading-[0.95] font-semibold tracking-tight text-balance sm:text-7xl lg:text-8xl">
@@ -48,8 +48,8 @@ export function Hero() {
 
         <div className="mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <p data-fade className="max-w-md leading-relaxed text-pretty text-muted-foreground">
-            notex is quiet infrastructure for prototypes, demos and small tools. One door, many rooms
-            &mdash; and only you know which ones are yours.
+            Quiet infrastructure for prototypes, demos and small tools &mdash; hosted entirely in Saudi
+            Arabia, encrypted in transit and at rest.
           </p>
           <div data-fade className="pointer-events-auto flex items-center gap-4">
             <a

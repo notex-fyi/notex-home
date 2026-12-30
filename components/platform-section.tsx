@@ -19,7 +19,7 @@ export function PlatformSection() {
           notex powers your <span className="festival-text">data-driven</span> prototypes.
         </>
       }
-      lead="Analytics, integrations and apps — hosted privately, shared on your terms."
+      lead="Analytics, integrations and apps — sovereign in KSA, shared on your terms."
     >
       <ul className="grid gap-px overflow-hidden rounded-lg border border-border bg-border/60 md:grid-cols-3">
         {principles.map((p) => (

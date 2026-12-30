@@ -21,6 +21,11 @@ export default function PrivacyPage() {
         When you sign in, notex stores the minimum needed to authenticate you and to decide which applications you may
         open: an identifier, your email address, your access grants and a timestamped record of access.
       </p>
+      <h2>Where data lives</h2>
+      <p>
+        notex is hosted entirely in the Kingdom of Saudi Arabia to preserve data sovereignty. All data is encrypted in
+        transit and stored at rest on encrypted disks.
+      </p>
       <h2>Sharing</h2>
       <p>Data is never sold, rented or used for advertising. It is only shared where required by law.</p>
       <h2>Your rights</h2>

@@ -62,12 +62,14 @@ export function SideRail() {
 
       <div
         aria-hidden="true"
-        className="fixed top-1/2 right-6 z-30 hidden -translate-y-1/2 items-center gap-4 text-xs tracking-widest text-muted-foreground uppercase [writing-mode:vertical-rl] lg:flex"
+        className="fixed top-1/2 right-6 z-30 hidden -translate-y-1/2 items-center gap-4 text-xs tracking-widest whitespace-nowrap text-muted-foreground uppercase [writing-mode:vertical-rl] lg:flex"
       >
         <span className="inline-flex items-center gap-2">
           <span className="size-1.5 rounded-full bg-accent" />
           All systems nominal
         </span>
+        <span className="h-10 w-px bg-border" />
+        <span>Hosted in KSA &middot; Encrypted</span>
         <span className="h-10 w-px bg-border" />
         <span className="tabular-nums">UTC {time}</span>
       </div>

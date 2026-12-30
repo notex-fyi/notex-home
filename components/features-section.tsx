@@ -4,11 +4,11 @@ import { RevealSection } from './reveal-section'
 
 const features = [
   { icon: BarChart3, title: 'Secure dashboards', body: 'Live analytics, visible only to invited eyes.' },
-  { icon: Database, title: 'Scalable data storage', body: 'Start with a slice. Grow when it’s earned.' },
+  { icon: Database, title: 'Scalable data storage', body: 'Encrypted disks in KSA. Grow when it’s earned.' },
   { icon: Boxes, title: 'Containerized apps', body: 'Every app in its own isolated box.' },
   { icon: Shapes, title: '3D / 4D modeling', body: 'Review models and timelines in the browser.' },
   { icon: Plug, title: 'Seamless integrations', body: 'Power BI, Streamlit, Shiny — one sign-in.' },
-  { icon: KeyRound, title: 'Scoped access', body: 'Per-app permissions with a full audit trail.' },
+  { icon: KeyRound, title: 'Scoped access', body: 'Per-app permissions over TLS, fully audited.' },
 ]
 
 export function FeaturesSection() {

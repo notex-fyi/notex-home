@@ -14,6 +14,10 @@ const notes = [
     a: 'Only what is needed to sign you in and record which apps you opened. No advertising, no resale, no profiling.',
   },
   {
+    q: 'Where is my data stored?',
+    a: 'Entirely in Saudi Arabia, to preserve data sovereignty. Everything is encrypted in transit and kept at rest on encrypted disks.',
+  },
+  {
     q: 'Is anything here final?',
     a: 'Rarely. Everything hosted on notex is a draft, a demo or an experiment, and should be treated that way.',
   },

@@ -1,6 +1,7 @@
 import { SiteHeader } from '@/components/site-header'
 import { SideRail } from '@/components/side-rail'
 import { Hero } from '@/components/hero'
+import { SovereigntyBand } from '@/components/sovereignty-band'
 import { PlatformSection } from '@/components/platform-section'
 import { FeaturesSection } from '@/components/features-section'
 import { AccessSection } from '@/components/access-section'
@@ -18,6 +19,7 @@ export default async function Page() {
       <SideRail />
       <main>
         <Hero />
+        <SovereigntyBand />
         <PlatformSection />
         <FeaturesSection />
         <AccessSection />

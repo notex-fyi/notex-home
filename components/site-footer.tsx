@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { ArrowUpRight } from 'lucide-react'
-import { CONTACT_EMAIL, LOGIN_URL } from '@/lib/site'
+import { CONTACT_EMAIL, LOGIN_URL, SOVEREIGNTY_LINE } from '@/lib/site'
 import wallFooter from '@/public/images/wall-footer.webp'
 import { Logo } from './logo'
 
@@ -57,9 +57,12 @@ export function SiteFooter() {
           </nav>
         </div>
 
-        <p className="text-sm leading-relaxed text-muted-foreground">
-          &copy; {new Date().getFullYear()} notex &ndash; {capabilities.join(' • ')}
-        </p>
+        <div className="flex flex-col gap-2 text-sm leading-relaxed text-muted-foreground md:flex-row md:justify-between">
+          <p>
+            &copy; {new Date().getFullYear()} notex &ndash; {capabilities.join(' • ')}
+          </p>
+          <p className="text-foreground/80">{SOVEREIGNTY_LINE}</p>
+        </div>
       </div>
     </footer>
   )

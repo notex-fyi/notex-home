@@ -63,30 +63,30 @@ export function IntegrationsSection() {
           <li
             key={name}
             data-reveal
-            className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card/70 transition-colors hover:border-accent/60"
+            className="group relative flex aspect-square flex-col overflow-hidden rounded-lg bg-foreground ring-1 ring-border transition-shadow hover:ring-2 hover:ring-accent"
           >
-            <div className="flex h-24 items-center justify-center bg-foreground px-6">
+            <div className="flex flex-1 items-center justify-center px-6 pb-16">
               <Image
                 src={logo}
                 alt=""
-                className={`w-auto object-contain transition-transform duration-500 group-hover:scale-110 ${wide ? 'h-7 max-w-full' : 'h-12'}`}
+                className={`w-auto object-contain transition-transform duration-500 group-hover:scale-110 ${wide ? 'h-8 max-w-full' : 'h-16'}`}
               />
             </div>
-            <div className="flex flex-col gap-1 px-4 py-4">
-              <span className="font-display text-base leading-snug font-medium">{name}</span>
+            <div className="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-background via-background/90 to-background/0 px-4 pt-10 pb-4 text-foreground">
+              <span className="font-display text-base leading-snug font-medium text-balance">{name}</span>
               <span className="text-sm text-muted-foreground">{kind}</span>
             </div>
           </li>
         ))}
-        <li data-reveal className="flex">
+        <li data-reveal className="flex aspect-square">
           <a
             href={`mailto:${CONTACT_EMAIL}?subject=Integration%20request`}
-            className="group flex w-full flex-col overflow-hidden rounded-lg border border-dashed border-accent/60 bg-accent/10 transition-colors hover:bg-accent/20"
+            className="group relative flex w-full flex-col overflow-hidden rounded-lg border border-dashed border-accent/60 bg-accent/10 transition-colors hover:bg-accent/20"
           >
-            <div className="flex h-24 items-center justify-center">
-              <Image src={openapi} alt="" className="h-10 w-auto opacity-90 invert" />
+            <div className="flex flex-1 items-center justify-center pb-16">
+              <Image src={openapi} alt="" className="h-14 w-auto opacity-90 invert" />
             </div>
-            <div className="flex items-end justify-between gap-2 px-4 py-4">
+            <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 px-4 pb-4">
               <div className="flex flex-col gap-1">
                 <span className="font-display text-base leading-snug font-medium">Anything with an API</span>
                 <span className="text-sm text-muted-foreground">REST, OData, SOAP, GraphQL</span>

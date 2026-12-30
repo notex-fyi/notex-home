@@ -4,6 +4,7 @@ import { Hero } from '@/components/hero'
 import { SovereigntyBand } from '@/components/sovereignty-band'
 import { PlatformSection } from '@/components/platform-section'
 import { FeaturesSection } from '@/components/features-section'
+import { IntegrationsSection } from '@/components/integrations-section'
 import { AccessSection } from '@/components/access-section'
 import { WorkspacesSection } from '@/components/workspaces-section'
 import { ArticlesSection } from '@/components/articles-section'
@@ -22,6 +23,7 @@ export default async function Page() {
         <SovereigntyBand />
         <PlatformSection />
         <FeaturesSection />
+        <IntegrationsSection />
         <AccessSection />
         <WorkspacesSection />
         <ArticlesSection articles={articles} />

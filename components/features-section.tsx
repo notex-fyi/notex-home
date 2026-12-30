@@ -7,7 +7,7 @@ const features = [
   { icon: Database, title: 'Scalable data storage', body: 'Encrypted disks in KSA. Grow when it’s earned.' },
   { icon: Boxes, title: 'Containerized apps', body: 'Every app in its own isolated box.' },
   { icon: Shapes, title: '3D / 4D modeling', body: 'Review models and timelines in the browser.' },
-  { icon: Plug, title: 'Seamless integrations', body: 'Power BI, Streamlit, Shiny — one sign-in.' },
+  { icon: Plug, title: 'Seamless integrations', body: 'Oracle, SAP, Microsoft 365 — anything with an API.' },
   { icon: KeyRound, title: 'Scoped access', body: 'Per-app permissions over TLS, fully audited.' },
 ]
 

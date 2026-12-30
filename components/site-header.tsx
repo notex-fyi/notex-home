@@ -17,6 +17,9 @@ export function SiteHeader() {
           <Link href="/#features" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
             Features
           </Link>
+          <Link href="/#integrations" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
+            Integrations
+          </Link>
           <Link href="/articles" className="hidden text-muted-foreground transition-colors hover:text-foreground md:inline">
             Articles
           </Link>

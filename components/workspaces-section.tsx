@@ -22,7 +22,7 @@ export function WorkspacesSection() {
   return (
     <RevealSection
       id="workspaces"
-      index="04"
+      index="05"
       eyebrow="Workspaces"
       wallpaper={wallWorkspaces}
       lead="Invite only. Sign in to see yours."

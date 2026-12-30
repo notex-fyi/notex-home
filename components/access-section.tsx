@@ -33,7 +33,7 @@ export function AccessSection() {
   return (
     <RevealSection
       id="access"
-      index="03"
+      index="04"
       eyebrow="Access"
       title={
         <>

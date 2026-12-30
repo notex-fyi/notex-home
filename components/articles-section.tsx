@@ -8,7 +8,7 @@ export function ArticlesSection({ articles }: { articles: ArticleSummary[] }) {
   return (
     <RevealSection
       id="articles"
-      index="05"
+      index="06"
       eyebrow="Articles"
       title={
         <>

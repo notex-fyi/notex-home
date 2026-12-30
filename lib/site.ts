@@ -20,6 +20,7 @@ export const sections = [
   { id: 'top', label: 'Index' },
   { id: 'platform', label: 'Platform' },
   { id: 'features', label: 'Features' },
+  { id: 'integrations', label: 'Integrations' },
   { id: 'access', label: 'Access' },
   { id: 'workspaces', label: 'Workspaces' },
   { id: 'articles', label: 'Articles' },
